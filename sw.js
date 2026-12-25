@@ -1,5 +1,5 @@
-// Offline copy of the game. build.mjs replaces 7b7c5a0401 with a content hash, so each build refreshes the cache.
-const CACHE = 'ucfamily-7b7c5a0401';
+// Offline copy of the game. build.mjs replaces 1f892c116d with a content hash, so each build refreshes the cache.
+const CACHE = 'ucfamily-1f892c116d';
 const FILES = ['./', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
 
 self.addEventListener('install', (e) => {
