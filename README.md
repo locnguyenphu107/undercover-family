@@ -24,7 +24,7 @@ Everyone gets a secret word. **Civilians** share one word, **Impostors** have a 
 ## Features
 
 - 3 to 30 players, with suggested roles for every group size.
-- 607 word pairs in 20 categories, in Vietnamese and English.
+- 637 word pairs in 20 categories, in Vietnamese and English.
 - Hidden roles: Civilians and Impostors do not know which side they are on.
 - Add your own words, or copy a prompt, ask any AI and paste the answer.
 - A scoreboard that adds itself up: Civilians +2, Impostors +3, Mr. White +4.
